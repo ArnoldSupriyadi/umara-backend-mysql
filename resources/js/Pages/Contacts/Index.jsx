@@ -101,9 +101,7 @@ export default function Index() {
                                         <span className="text-sm text-gray-500 font-medium w-20 mt-1">Instagram:</span>
                                         <div className="flex flex-col gap-1">
                                             <span className="text-card-umara-group-brown-dark font-medium"><a href="https://www.instagram.com/lumpang_emas/?hl=en" target="_blank" rel="noopener noreferrer" className="hover:underline">@lumpang_emas</a></span>
-                                            <span className="text-card-umara-group-brown-dark font-medium"><a href="https://www.instagram.com/umarahouse/?hl=en" target="_blank" rel="noopener noreferrer" className="hover:underline">@umarahouse</a></span>
-                                            <span className="text-card-umara-group-brown-dark font-medium"><a href="https://www.instagram.com/rasaumara/?hl=en" target="_blank" rel="noopener noreferrer" className="hover:underline">@rasaumara</a></span>
-                                        </div>
+                                            <span className="text-card-umara-group-brown-dark font-medium"><a href="https://www.instagram.com/umarahouse/?hl=en" target="_blank" rel="noopener noreferrer" className="hover:underline">@umarahouse</a></span>                                        </div>
                                     </div>
                                     <div className="flex items-center gap-3">
                                         <span className="text-sm text-gray-500 font-medium w-20">Phone:</span>

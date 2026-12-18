@@ -128,7 +128,7 @@ export default function Index() {
                                     <div className="space-y-4">
                                         <div className="flex items-center gap-3">
                                             <span className="text-sm text-gray-500 font-medium w-20">Instagram:</span>
-                                            <span className="text-card-umara-group-brown-dark font-medium"><a href="https://www.instagram.com/umarakulina/" target="_blank" rel="noopener noreferrer" className="hover:underline">@UmaraMitraKulina</a></span>
+                                            <span className="text-card-umara-group-brown-dark font-medium"><a href="https://www.instagram.com/umarakulina/" target="_blank" rel="noopener noreferrer" className="hover:underline">@umarakulina</a></span>
                                         </div>
                                         <div className="flex items-center gap-3">
                                             <span className="text-sm text-gray-500 font-medium w-20">Phone:</span>
